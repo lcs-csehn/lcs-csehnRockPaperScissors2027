@@ -51,11 +51,11 @@ struct RockPaperScissorsView: View {
     // Colour of result text
     var resultColor: Color {
         if result.contains("win") {
-            return Color.green
+            return Color.teal
         } else if result.contains("lost") {
-            return Color.red
+            return Color.blue
         } else {
-            return Color.gray
+            return Color.yellow
         }
     }
     
